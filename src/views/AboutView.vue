@@ -2,14 +2,8 @@
 </script>
 
 <template>
-  <div class="about">
-    <h1>Про нас</h1>
-    <p>Це сторінка About</p>
+  <div class="p-5">
+    <h1 class="text-3xl font-bold text-gray-800 mb-4">Про нас</h1>
+    <p class="text-gray-600 text-lg">Це сторінка з інформацією про проєкт.</p>
   </div>
 </template>
-
-<style scoped>
-.about {
-  padding: 20px;
-}
-</style>

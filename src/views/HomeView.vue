@@ -2,14 +2,8 @@
 </script>
 
 <template>
-  <div class="home">
-    <h1>Головна сторінка</h1>
-    <p>Ласкаво просимо!</p>
+  <div class="p-5">
+    <h1 class="text-3xl font-bold text-gray-800 mb-4">Головна сторінка</h1>
+    <p class="text-gray-600 text-lg">Ласкаво просимо на головну сторінку!</p>
   </div>
 </template>
-
-<style scoped>
-.home {
-  padding: 20px;
-}
-</style>
